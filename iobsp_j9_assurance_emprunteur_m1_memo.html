@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>À quoi sert l'assurance emprunteur</title>
+<style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">IOBSP Niveau 2 · Journée 9 <span>/</span> Les assurances emprunteurs — Module 1</div><h1>À quoi sert l'assurance emprunteur</h1><p class="sous">Fiche mémo détaillée — rôle, quotités et place dans le coût du crédit</p>
+</div></header>
+<div class="wrap">
+<a class="dl" href="J9_M1_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<h2><span class="num">1 ·</span>La question que tous vos clients poseront</h2>
+<div class="carte">
+<div class="enc"><span class="t">« L&#x27;ASSURANCE EMPRUNTEUR EST-ELLE OBLIGATOIRE ? »</span>NON, <b>ELLE N&#x27;EST PAS LÉGALEMENT OBLIGATOIRE</b>. Aucun texte ne l&#x27;impose. Mais aucun prêteur n&#x27;accordera un crédit immobilier sans elle : elle est <b>EXIGÉE PAR LA BANQUE</b> comme condition d&#x27;octroi, non imposée par la loi.</div>
+<div class="enc ci"><span class="t">ET CETTE NUANCE N&#x27;EST PAS UN DÉTAIL DE VOCABULAIRE</span>① Parce qu&#x27;elle <b>CONDITIONNE L&#x27;OCTROI</b>, elle <b>ENTRE DANS LE TAEG</b> — critère unique vu en journée 5. ② Parce qu&#x27;elle est exigée par la banque et non par la loi, <b>LE CLIENT GARDE LE CHOIX DE SON ASSUREUR</b> — c&#x27;est l&#x27;objet des modules 4 et 5.</div>
+</div>
+<h2><span class="num">2 ·</span>Qui l&#x27;assurance protège-t-elle ?</h2>
+<div class="carte">
+<p>La réponse comporte trois noms — la plupart des clients n&#x27;en citent qu&#x27;un.</p>
+<div class="tri">
+<div><div class="h"><b>L&#x27;EMPRUNTEUR</b></div>Si un accident de la vie l&#x27;empêche de rembourser, l&#x27;assurance prend le relais et il conserve son logement</div>
+<div><div class="h"><b>SA FAMILLE</b></div>En cas de décès, ce sont les héritiers qui supporteraient la dette. L&#x27;assurance évite que le décès se traduise par la perte du logement</div>
+<div><div class="h"><b>LE PRÊTEUR</b></div>C&#x27;est la raison pour laquelle il l&#x27;exige : elle garantit le remboursement du capital restant dû quoi qu&#x27;il arrive</div>
+</div>
+<div class="enc"><span class="t">LA TENSION À RETOURNER</span>Le client la perçoit comme une contrainte imposée par la banque, alors qu&#x27;elle le protège LUI, en premier lieu. Une partie de votre travail consiste à retourner cette perception.</div>
+</div>
+<h2><span class="num">3 ·</span>La quotité — la notion centrale</h2>
+<div class="carte">
+<div class="enc"><span class="t">DÉFINITION</span>La quotité, c&#x27;est le <b>POURCENTAGE DU CAPITAL COUVERT SUR LA TÊTE DE CHAQUE EMPRUNTEUR</b>. Sur un emprunteur seul : elle est de 100 %. Sur un couple : elle se répartit — et le total peut aller jusqu&#x27;à 200 %.</div>
+<table><thead><tr>
+<th>Quotité 50 / 50 — total 100 %</th>
+<th>Quotité 100 / 100 — total 200 %</th>
+</tr></thead><tbody>
+<tr><td>En cas de décès de l&#x27;un, l&#x27;assurance rembourse <b>LA MOITIÉ</b> du capital</td><td>En cas de décès de l&#x27;un, l&#x27;assurance rembourse <b>LA TOTALITÉ</b> du capital</td></tr>
+<tr><td>restant dû</td><td>restant dû</td></tr>
+<tr><td><b>L&#x27;AUTRE MOITIÉ RESTE À LA CHARGE DU SURVIVANT</b></td><td><b>LE SURVIVANT N&#x27;A PLUS RIEN À PAYER</b></td></tr>
+<tr><td>La formule la moins chère</td><td>Elle coûte deux fois plus cher</td></tr>
+</tbody></table>
+<div class="enc al"><span class="t">LE PIÈGE À ÉVITER</span>Une quotité totale de 100 % NE couvre PAS le prêt en entier. En 50/50, le total fait bien 100 % — mais au décès de l&#x27;un, seule la moitié du capital est remboursée.</div>
+</div>
+<h2><span class="num">4 ·</span>L&#x27;exemple qui permet de décider</h2>
+<div class="carte">
+<p>Couple empruntant 250 000 € sur 20 ans · assurance à 0,34 % du capital initial par an · taux du prêt 3,25 %. Taux de démonstration.</p>
+<table><thead><tr>
+<th>Le coût de l&#x27;assurance</th>
+<th>Quotité 50/50</th>
+<th>Quotité 100/100</th>
+</tr></thead><tbody>
+<tr><td>Prime annuelle</td><td>850 €</td><td>1 700 €</td></tr>
+<tr><td>Coût total sur 20 ans</td><td>17 000 €</td><td>34 000 €</td></tr>
+<tr><td><b>ÉCART DE PRIME</b></td><td colspan="2">17 000 € sur toute la durée</td></tr>
+<tr><td>Ce que cet écart achète — décès au bout de 10 ans</td><td>Quotité 50/50</td><td>Quotité 100/100</td></tr>
+<tr><td>Capital restant dû</td><td>145 109 €</td><td>145 109 €</td></tr>
+<tr><td>Versé par l&#x27;assurance</td><td>72 554 €</td><td>145 109 €</td></tr>
+<tr><td><b>RESTE À LA CHARGE DU SURVIVANT</b></td><td>72 554 €</td><td>0 €</td></tr>
+<tr><td>Soit une mensualité de</td><td>≈ 709 € pendant 10 ans</td><td>—</td></tr>
+</tbody></table>
+<div class="enc"><span class="t">L&#x27;ARBITRAGE, POSÉ EN CHIFFRES</span>17 000 € de prime supplémentaire contre 72 500 € qui resteraient à la charge du survivant — au moment précis où le foyer vient de perdre un revenu.</div>
+<p>Vous ne décidez pas à la place du client. Mais c&#x27;est ainsi qu&#x27;il faut présenter la question, parce que c&#x27;est ainsi qu&#x27;il peut décider en connaissance de cause.</p>
+</div>
+<h2><span class="num">5 ·</span>Les trois questions pour arbitrer une quotité</h2>
+<div class="carte">
+<p>La question, et ce qu&#x27;elle éclaire</p>
+<ol class="q">
+<li>Les deux revenus sont-ils comparables, ou l&#x27;un porte-t-il l&#x27;essentiel du budget ? Si un seul revenu fait vivre le foyer, la quotité doit être concentrée sur cette tête</li>
+<li>Que se passerait-il concrètement si l&#x27;un des deux disparaissait ? Le survivant pourrait-il assumer la mensualité restante avec son seul revenu ?</li>
+<li>Y a-t-il des enfants, et à quelle échéance ? Un foyer avec de jeunes enfants n&#x27;a pas la même exposition qu&#x27;un couple dont les enfants sont autonomes</li>
+</ol>
+<div class="enc"><span class="t">UNE REMARQUE DE MÉTHODE</span>Ces questions touchent à l&#x27;intime, et se posent avec retenue. Mais ne pas les poser du tout, c&#x27;est laisser le client choisir sa quotité sur le seul critère du prix — et c&#x27;est le plus mauvais des critères pour cette décision.</div>
+</div>
+<h2><span class="num">6 ·</span>L&#x27;assurance dans le coût du crédit</h2>
+<div class="carte">
+<div class="enc"><span class="t">CE QUI RELIE CE MODULE À TOUT LE PARCOURS</span>L&#x27;assurance emprunteur représente une part très significative du coût total d&#x27;un crédit immobilier. Sur certains profils et à taux modéré, elle coûte davantage que les intérêts eux-mêmes.</div>
+<p><b>RAPPEL J</b>6 : parce qu&#x27;elle conditionne l&#x27;octroi, elle <b>ENTRE DANS LE TAEG</b>. Deux offres au même taux nominal peuvent donc afficher des TAEG très différents selon le coût de leur assurance. <b>RAPPEL J</b>8 : sur les dossiers à risque aggravé, c&#x27;est souvent l&#x27;assurance qui fait franchir le <b>TAUX D&#x27;USURE</b> — le dossier est alors refusé non pour insolvabilité, mais parce que le taux est devenu illégal.</p>
+<p>L&#x27;assurance n&#x27;est pas un accessoire du crédit. C&#x27;est un poste de coût majeur et un levier de négociation que trop d&#x27;intermédiaires négligent.</p>
+<div class="enc"><span class="t">FRONTIÈRE AVEC LA JOURNÉE 7</span><b>LA JOURNÉE</b> 7 a traité <b>L&#x27;ACCÈS AU CRÉDIT</b> : ce client peut-il être assuré ? Convention <b>AERAS</b>, droit à l&#x27;oubli, grille de référence, écrêtement. <b>CETTE JOURNÉE</b> traite <b>LA TARIFICATION</b>, le libre choix, l&#x27;équivalence de garanties et la substitution.</div>
+<div class="enc"><span class="t">À RETENIR</span>• L&#x27;assurance n&#x27;est PAS légalement obligatoire — elle est exigée par le prêteur. • Elle entre dans le TAEG parce qu&#x27;elle conditionne l&#x27;octroi. • Elle protège trois personnes : l&#x27;emprunteur, sa famille, le prêteur. • La quotité : le pourcentage du capital couvert sur chaque tête · jusqu&#x27;à 200 % sur un couple. • 50/50 → l&#x27;assurance rembourse la moitié, le reste est à la charge du survivant. • 100/100 → l&#x27;assurance rembourse tout, mais la formule coûte deux fois plus cher. • L&#x27;assurance peut coûter plus que les intérêts sur certains profils.</div>
+<p>Sources vérifiées le 10 décembre 2026. Caractère non légalement obligatoire de l&#x27;assurance emprunteur et notion de quotité : sources professionnelles concordantes. Rappels de la journée 5 (critère unique du TAEG : tout ce qui conditionne l&#x27;octroi) et de la journée 7, module 6 (convention <b>AERAS</b>, écrêtement, franchissement du taux d&#x27;usure sur les dossiers à risque aggravé) — supports internes TMK. Arrêté du 18 juillet 2022, annexe A, section A.4. L&#x27;exemple chiffré a été calculé et vérifié en interne : prime de 0,34 % du capital initial, capital restant dû par la formule d&#x27;amortissement à 3,25 % sur 240 mois. <b>RÉSERVES</b> : le taux d&#x27;assurance de 0,34 % est un taux de démonstration et ne reflète pas un tarif de marché — les tarifs varient fortement selon l&#x27;âge, l&#x27;état de santé, la profession et le type de contrat, ce qui fait l&#x27;objet du module 6 ; les exigences des prêteurs en matière de quotité minimale relèvent de leur politique commerciale et ne sont pas chiffrées ; l&#x27;assiette de calcul de la prime — capital initial ou capital restant dû — diffère selon les contrats et est traitée au module 3.</p>
+</div>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div></body></html>
